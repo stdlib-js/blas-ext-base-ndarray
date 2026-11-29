@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-21)
+## Unreleased (2026-11-29)
 
 <section class="features">
 
@@ -725,6 +725,10 @@
 
 <details>
 
+-   [`54e5e19`](https://github.com/stdlib-js/stdlib/commit/54e5e19f1764a423b0d34da6280a00b8b235d677) - **docs:** update examples [(#16969)](https://github.com/stdlib-js/stdlib/pull/16969) _(by stdlib-bot)_
+-   [`61fde61`](https://github.com/stdlib-js/stdlib/commit/61fde61cf6ea38432509b396997fb84ae731b4fb) - **test:** clean-up and align native and non-native tests [(#16863)](https://github.com/stdlib-js/stdlib/pull/16863) _(by Ujjwal Verma)_
+-   [`2fed713`](https://github.com/stdlib-js/stdlib/commit/2fed713a78e525fc5af8c335a93a63e52860ad60) - **docs:** update related packages sections [(#16912)](https://github.com/stdlib-js/stdlib/pull/16912) _(by stdlib-bot)_
+-   [`1d5312c`](https://github.com/stdlib-js/stdlib/commit/1d5312c48b53915948077e42122b82eb872ccf9d) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/dcusumkbn` [(#16776)](https://github.com/stdlib-js/stdlib/pull/16776) _(by Chirag Anand)_
 -   [`bf1a7b3`](https://github.com/stdlib-js/stdlib/commit/bf1a7b3cd0d887162c30c54fec2199760a06715f) - **docs:** update example [(#16740)](https://github.com/stdlib-js/stdlib/pull/16740) _(by stdlib-bot)_
 -   [`bd7dc67`](https://github.com/stdlib-js/stdlib/commit/bd7dc671a7596140845385a9dae5d60084059d3e) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/dcusumors` [(#16733)](https://github.com/stdlib-js/stdlib/pull/16733) _(by KevinF718)_
 -   [`19a6cd0`](https://github.com/stdlib-js/stdlib/commit/19a6cd075592113c1ac1c8fc6abfcda3ec1ee0b6) - **feat:** add `blas/ext/base/ndarray/dasumpw` [(#16217)](https://github.com/stdlib-js/stdlib/pull/16217) _(by MJ)_
@@ -1443,7 +1447,7 @@
 
 ### Contributors
 
-A total of 21 people contributed to this release. Thank you to the following contributors:
+A total of 22 people contributed to this release. Thank you to the following contributors:
 
 -   Aditya Kumar
 -   Aman Singh
@@ -1452,6 +1456,7 @@ A total of 21 people contributed to this release. Thank you to the following con
 -   Athan Reines
 -   Atharva Patange
 -   AyushiJain18270
+-   Chirag Anand
 -   Deepanshu-Mehta
 -   Gururaj Gurram
 -   Karan Anand
