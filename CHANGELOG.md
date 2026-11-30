@@ -4,12 +4,17 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-29)
+## Unreleased (2026-11-30)
 
 <section class="features">
 
 ### Features
 
+-   [`ec444f7`](https://github.com/stdlib-js/stdlib/commit/ec444f7482b0d6bfc1fb4bedcba603712fff70bb) - add `blas/ext/base/ndarray/szeros` [(#16363)](https://github.com/stdlib-js/stdlib/pull/16363)
+-   [`fd9200b`](https://github.com/stdlib-js/stdlib/commit/fd9200bbd4598b734cf0d3506b2a2d9178b8ffcd) - add `blas/ext/base/ndarray/dzeros` [(#16340)](https://github.com/stdlib-js/stdlib/pull/16340)
+-   [`ae96be2`](https://github.com/stdlib-js/stdlib/commit/ae96be222418c9dbef23b6edab338ae7762b5fc3) - add `blas/ext/base/ndarray/sones` [(#16334)](https://github.com/stdlib-js/stdlib/pull/16334)
+-   [`96ad35d`](https://github.com/stdlib-js/stdlib/commit/96ad35dc937039b155cfc137dab359ef428535d2) - add `blas/ext/base/ndarray/dones` [(#16333)](https://github.com/stdlib-js/stdlib/pull/16333)
+-   [`aab0a39`](https://github.com/stdlib-js/stdlib/commit/aab0a39ff641f6e7cc473bfc5107d0224c87844e) - add `blas/ext/base/ndarray/dssumpw` [(#16296)](https://github.com/stdlib-js/stdlib/pull/16296)
 -   [`19a6cd0`](https://github.com/stdlib-js/stdlib/commit/19a6cd075592113c1ac1c8fc6abfcda3ec1ee0b6) - add `blas/ext/base/ndarray/dasumpw` [(#16217)](https://github.com/stdlib-js/stdlib/pull/16217)
 -   [`4255354`](https://github.com/stdlib-js/stdlib/commit/42553545771758506a5980f83c6a402ce3658576) - add `blas/ext/base/ndarray/sasumpw` [(#16231)](https://github.com/stdlib-js/stdlib/pull/16231)
 -   [`a169991`](https://github.com/stdlib-js/stdlib/commit/a169991c1aa3cb5f1aabd346c3769fe0862eb8da) - add `blas/ext/base/ndarray/dapxsumkbn` [(#16434)](https://github.com/stdlib-js/stdlib/pull/16434)
@@ -725,6 +730,15 @@
 
 <details>
 
+-   [`98c491b`](https://github.com/stdlib-js/stdlib/commit/98c491ba668846c38b2e08e424214711bcd0621e) - **docs:** update examples [(#16999)](https://github.com/stdlib-js/stdlib/pull/16999) _(by stdlib-bot)_
+-   [`ec444f7`](https://github.com/stdlib-js/stdlib/commit/ec444f7482b0d6bfc1fb4bedcba603712fff70bb) - **feat:** add `blas/ext/base/ndarray/szeros` [(#16363)](https://github.com/stdlib-js/stdlib/pull/16363) _(by MJ)_
+-   [`fd9200b`](https://github.com/stdlib-js/stdlib/commit/fd9200bbd4598b734cf0d3506b2a2d9178b8ffcd) - **feat:** add `blas/ext/base/ndarray/dzeros` [(#16340)](https://github.com/stdlib-js/stdlib/pull/16340) _(by MJ)_
+-   [`ae96be2`](https://github.com/stdlib-js/stdlib/commit/ae96be222418c9dbef23b6edab338ae7762b5fc3) - **feat:** add `blas/ext/base/ndarray/sones` [(#16334)](https://github.com/stdlib-js/stdlib/pull/16334) _(by MJ)_
+-   [`96ad35d`](https://github.com/stdlib-js/stdlib/commit/96ad35dc937039b155cfc137dab359ef428535d2) - **feat:** add `blas/ext/base/ndarray/dones` [(#16333)](https://github.com/stdlib-js/stdlib/pull/16333) _(by MJ)_
+-   [`aab0a39`](https://github.com/stdlib-js/stdlib/commit/aab0a39ff641f6e7cc473bfc5107d0224c87844e) - **feat:** add `blas/ext/base/ndarray/dssumpw` [(#16296)](https://github.com/stdlib-js/stdlib/pull/16296) _(by MJ, Athan Reines)_
+-   [`54378ea`](https://github.com/stdlib-js/stdlib/commit/54378ea4e13473a3d2f6d6d78ac1a7e9cd6253dd) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/daxpb` [(#16936)](https://github.com/stdlib-js/stdlib/pull/16936) _(by SARTHAK)_
+-   [`755a186`](https://github.com/stdlib-js/stdlib/commit/755a1861ba104664b04d807fb2b9c64e3a02b4a7) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/saxpb` [(#16944)](https://github.com/stdlib-js/stdlib/pull/16944) _(by SARTHAK)_
+-   [`d241050`](https://github.com/stdlib-js/stdlib/commit/d2410509598677c617c57d320f38472ee691b6b1) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/dwax` [(#16945)](https://github.com/stdlib-js/stdlib/pull/16945) _(by SARTHAK)_
 -   [`54e5e19`](https://github.com/stdlib-js/stdlib/commit/54e5e19f1764a423b0d34da6280a00b8b235d677) - **docs:** update examples [(#16969)](https://github.com/stdlib-js/stdlib/pull/16969) _(by stdlib-bot)_
 -   [`61fde61`](https://github.com/stdlib-js/stdlib/commit/61fde61cf6ea38432509b396997fb84ae731b4fb) - **test:** clean-up and align native and non-native tests [(#16863)](https://github.com/stdlib-js/stdlib/pull/16863) _(by Ujjwal Verma)_
 -   [`2fed713`](https://github.com/stdlib-js/stdlib/commit/2fed713a78e525fc5af8c335a93a63e52860ad60) - **docs:** update related packages sections [(#16912)](https://github.com/stdlib-js/stdlib/pull/16912) _(by stdlib-bot)_
@@ -1447,7 +1461,7 @@
 
 ### Contributors
 
-A total of 22 people contributed to this release. Thank you to the following contributors:
+A total of 23 people contributed to this release. Thank you to the following contributors:
 
 -   Aditya Kumar
 -   Aman Singh
@@ -1466,6 +1480,7 @@ A total of 22 people contributed to this release. Thank you to the following con
 -   Muhammad Haris
 -   Philipp Burckhardt
 -   Prajjwal Bajpai
+-   SARTHAK
 -   Sagar Ratna Chaudhary
 -   Samarth Kolarkar
 -   Sutar Siddhram Kashinath
