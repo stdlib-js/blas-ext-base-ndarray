@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-30)
+## Unreleased (2026-12-08)
 
 <section class="features">
 
@@ -730,6 +730,9 @@
 
 <details>
 
+-   [`6a8ac90`](https://github.com/stdlib-js/stdlib/commit/6a8ac90042ac70722570617acf4485d9da6db801) - **docs:** update examples [(#17062)](https://github.com/stdlib-js/stdlib/pull/17062) _(by stdlib-bot)_
+-   [`f129080`](https://github.com/stdlib-js/stdlib/commit/f129080b302eed7102e144acd725d9af897e11fe) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/ctriu` [(#17042)](https://github.com/stdlib-js/stdlib/pull/17042) _(by UJJWAL RAJ, Athan Reines)_
+-   [`e5b8408`](https://github.com/stdlib-js/stdlib/commit/e5b84080ff01ac5e003a97a538d6d58e4de0f619) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/capx` [(#17041)](https://github.com/stdlib-js/stdlib/pull/17041) _(by UJJWAL RAJ, Athan Reines)_
 -   [`98c491b`](https://github.com/stdlib-js/stdlib/commit/98c491ba668846c38b2e08e424214711bcd0621e) - **docs:** update examples [(#16999)](https://github.com/stdlib-js/stdlib/pull/16999) _(by stdlib-bot)_
 -   [`ec444f7`](https://github.com/stdlib-js/stdlib/commit/ec444f7482b0d6bfc1fb4bedcba603712fff70bb) - **feat:** add `blas/ext/base/ndarray/szeros` [(#16363)](https://github.com/stdlib-js/stdlib/pull/16363) _(by MJ)_
 -   [`fd9200b`](https://github.com/stdlib-js/stdlib/commit/fd9200bbd4598b734cf0d3506b2a2d9178b8ffcd) - **feat:** add `blas/ext/base/ndarray/dzeros` [(#16340)](https://github.com/stdlib-js/stdlib/pull/16340) _(by MJ)_
@@ -1461,7 +1464,7 @@
 
 ### Contributors
 
-A total of 23 people contributed to this release. Thank you to the following contributors:
+A total of 24 people contributed to this release. Thank you to the following contributors:
 
 -   Aditya Kumar
 -   Aman Singh
@@ -1484,6 +1487,7 @@ A total of 23 people contributed to this release. Thank you to the following con
 -   Sagar Ratna Chaudhary
 -   Samarth Kolarkar
 -   Sutar Siddhram Kashinath
+-   UJJWAL RAJ
 -   Uday Kakade
 -   Ujjwal Verma
 
