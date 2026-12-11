@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-08)
+## Unreleased (2026-12-11)
 
 <section class="features">
 
@@ -730,6 +730,8 @@
 
 <details>
 
+-   [`9b24536`](https://github.com/stdlib-js/stdlib/commit/9b24536f2743e172650ed8466b96afc6a840ffed) - **docs:** update examples [(#17325)](https://github.com/stdlib-js/stdlib/pull/17325) _(by stdlib-bot)_
+-   [`3d739f3`](https://github.com/stdlib-js/stdlib/commit/3d739f3adcd3118e8eccb36b71e516267b2a883f) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/caxpb` [(#17261)](https://github.com/stdlib-js/stdlib/pull/17261) _(by AP2203, Athan Reines)_
 -   [`6a8ac90`](https://github.com/stdlib-js/stdlib/commit/6a8ac90042ac70722570617acf4485d9da6db801) - **docs:** update examples [(#17062)](https://github.com/stdlib-js/stdlib/pull/17062) _(by stdlib-bot)_
 -   [`f129080`](https://github.com/stdlib-js/stdlib/commit/f129080b302eed7102e144acd725d9af897e11fe) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/ctriu` [(#17042)](https://github.com/stdlib-js/stdlib/pull/17042) _(by UJJWAL RAJ, Athan Reines)_
 -   [`e5b8408`](https://github.com/stdlib-js/stdlib/commit/e5b84080ff01ac5e003a97a538d6d58e4de0f619) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/capx` [(#17041)](https://github.com/stdlib-js/stdlib/pull/17041) _(by UJJWAL RAJ, Athan Reines)_
@@ -1464,8 +1466,9 @@
 
 ### Contributors
 
-A total of 24 people contributed to this release. Thank you to the following contributors:
+A total of 25 people contributed to this release. Thank you to the following contributors:
 
+-   AP2203
 -   Aditya Kumar
 -   Aman Singh
 -   Aniket Sonawane
