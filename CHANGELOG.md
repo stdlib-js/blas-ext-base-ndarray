@@ -4,12 +4,17 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-17)
+## Unreleased (2026-12-18)
 
 <section class="features">
 
 ### Features
 
+-   [`4a2a95d`](https://github.com/stdlib-js/stdlib/commit/4a2a95db6c4b6280937a1207262ea9956cfc31e8) - add `blas/ext/base/ndarray/dxpby` [(#17059)](https://github.com/stdlib-js/stdlib/pull/17059)
+-   [`56f47ac`](https://github.com/stdlib-js/stdlib/commit/56f47ac6a10353f24b7c99ef6fa08e23c6d968a5) - add `blas/ext/base/ndarray/gxpby` [(#17131)](https://github.com/stdlib-js/stdlib/pull/17131)
+-   [`0b741d8`](https://github.com/stdlib-js/stdlib/commit/0b741d812450602994826cd364126fee30a513bc) - add `blas/ext/base/ndarray/sdsapxsumpw` [(#17203)](https://github.com/stdlib-js/stdlib/pull/17203)
+-   [`98bcba8`](https://github.com/stdlib-js/stdlib/commit/98bcba89f65fe5554c53a29be5c095bc13ac0201) - add `blas/ext/base/ndarray/gapxsumors` [(#17123)](https://github.com/stdlib-js/stdlib/pull/17123)
+-   [`443cbe1`](https://github.com/stdlib-js/stdlib/commit/443cbe1d26d60c4f4ddbef75b7a60e07dcf21456) - add `blas/ext/base/ndarray/gconjoin` [(#17460)](https://github.com/stdlib-js/stdlib/pull/17460)
 -   [`e94b8ed`](https://github.com/stdlib-js/stdlib/commit/e94b8edadf87bd9bc3177727c70e96ca8eb93015) - add `blas/ext/base/ndarray/gindex-of-same-value` [(#17459)](https://github.com/stdlib-js/stdlib/pull/17459)
 -   [`d5ce28c`](https://github.com/stdlib-js/stdlib/commit/d5ce28c37b05e017b2eeec3bc54c15c2e37a9592) - add `blas/ext/base/ndarray/dnanasum` [(#16256)](https://github.com/stdlib-js/stdlib/pull/16256)
 -   [`29a8025`](https://github.com/stdlib-js/stdlib/commit/29a8025e3aa69b9f44ef7e90d72e5a6c00f06d80) - add `blas/ext/base/ndarray/dnanasumors` [(#16241)](https://github.com/stdlib-js/stdlib/pull/16241)
@@ -761,6 +766,13 @@
 
 <details>
 
+-   [`3d78524`](https://github.com/stdlib-js/stdlib/commit/3d785249e30d294e1423f71169ca4077056f349a) - **docs:** update example [(#17624)](https://github.com/stdlib-js/stdlib/pull/17624) _(by stdlib-bot)_
+-   [`4a2a95d`](https://github.com/stdlib-js/stdlib/commit/4a2a95db6c4b6280937a1207262ea9956cfc31e8) - **feat:** add `blas/ext/base/ndarray/dxpby` [(#17059)](https://github.com/stdlib-js/stdlib/pull/17059) _(by Sutar Siddhram Kashinath, Ujjwal Verma)_
+-   [`56f47ac`](https://github.com/stdlib-js/stdlib/commit/56f47ac6a10353f24b7c99ef6fa08e23c6d968a5) - **feat:** add `blas/ext/base/ndarray/gxpby` [(#17131)](https://github.com/stdlib-js/stdlib/pull/17131) _(by Sutar Siddhram Kashinath, Atharva Patange)_
+-   [`0b741d8`](https://github.com/stdlib-js/stdlib/commit/0b741d812450602994826cd364126fee30a513bc) - **feat:** add `blas/ext/base/ndarray/sdsapxsumpw` [(#17203)](https://github.com/stdlib-js/stdlib/pull/17203) _(by Atharva Patange, Athan Reines)_
+-   [`98bcba8`](https://github.com/stdlib-js/stdlib/commit/98bcba89f65fe5554c53a29be5c095bc13ac0201) - **feat:** add `blas/ext/base/ndarray/gapxsumors` [(#17123)](https://github.com/stdlib-js/stdlib/pull/17123) _(by Atharva Patange)_
+-   [`443cbe1`](https://github.com/stdlib-js/stdlib/commit/443cbe1d26d60c4f4ddbef75b7a60e07dcf21456) - **feat:** add `blas/ext/base/ndarray/gconjoin` [(#17460)](https://github.com/stdlib-js/stdlib/pull/17460) _(by Atharva Patange)_
+-   [`b01469b`](https://github.com/stdlib-js/stdlib/commit/b01469bb136196088e693f28f85788bf7496c2d2) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/ccopy-within` [(#17586)](https://github.com/stdlib-js/stdlib/pull/17586) _(by Gopal Raj Lohiya)_
 -   [`6c54f97`](https://github.com/stdlib-js/stdlib/commit/6c54f97da5104cb880e019abe5f273835fc7295f) - **docs:** update example [(#17590)](https://github.com/stdlib-js/stdlib/pull/17590) _(by stdlib-bot)_
 -   [`d2f7f09`](https://github.com/stdlib-js/stdlib/commit/d2f7f0916b4b66d294c722e83413d94bdcac94e5) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/dcusumpw` [(#17540)](https://github.com/stdlib-js/stdlib/pull/17540) _(by Ippili Chinmayi)_
 -   [`6b51059`](https://github.com/stdlib-js/stdlib/commit/6b510598759ed4cde9e945d34dc0ae1fac8ec780) - **docs:** update Markdown equation elements _(by stdlib-bot)_
@@ -1536,7 +1548,7 @@
 
 ### Contributors
 
-A total of 29 people contributed to this release. Thank you to the following contributors:
+A total of 30 people contributed to this release. Thank you to the following contributors:
 
 -   AP2203
 -   Aditya Kumar
@@ -1551,6 +1563,7 @@ A total of 29 people contributed to this release. Thank you to the following con
 -   Chirag Anand
 -   Debojit Dey
 -   Deepanshu-Mehta
+-   Gopal Raj Lohiya
 -   Gururaj Gurram
 -   Ippili Chinmayi
 -   Karan Anand
