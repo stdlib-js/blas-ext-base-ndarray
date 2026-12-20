@@ -4,12 +4,14 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-18)
+## Unreleased (2026-12-20)
 
 <section class="features">
 
 ### Features
 
+-   [`b52b516`](https://github.com/stdlib-js/stdlib/commit/b52b51673a9d7f096de368c5304a1360a94974cf) - add `blas/ext/base/ndarray/dindex-of-less-than` [(#15884)](https://github.com/stdlib-js/stdlib/pull/15884)
+-   [`66eb623`](https://github.com/stdlib-js/stdlib/commit/66eb623470b1bbeff0b67de64ac16142ca823e40) - add `blas/ext/base/ndarray/sindex-of-less-than` [(#15885)](https://github.com/stdlib-js/stdlib/pull/15885)
 -   [`4a2a95d`](https://github.com/stdlib-js/stdlib/commit/4a2a95db6c4b6280937a1207262ea9956cfc31e8) - add `blas/ext/base/ndarray/dxpby` [(#17059)](https://github.com/stdlib-js/stdlib/pull/17059)
 -   [`56f47ac`](https://github.com/stdlib-js/stdlib/commit/56f47ac6a10353f24b7c99ef6fa08e23c6d968a5) - add `blas/ext/base/ndarray/gxpby` [(#17131)](https://github.com/stdlib-js/stdlib/pull/17131)
 -   [`0b741d8`](https://github.com/stdlib-js/stdlib/commit/0b741d812450602994826cd364126fee30a513bc) - add `blas/ext/base/ndarray/sdsapxsumpw` [(#17203)](https://github.com/stdlib-js/stdlib/pull/17203)
@@ -766,6 +768,14 @@
 
 <details>
 
+-   [`e898097`](https://github.com/stdlib-js/stdlib/commit/e8980974b84c51bfc099a438a547f668b3c175c6) - **docs:** update example [(#17709)](https://github.com/stdlib-js/stdlib/pull/17709) _(by stdlib-bot)_
+-   [`af6692e`](https://github.com/stdlib-js/stdlib/commit/af6692e72bcde5a1dc50dd3f04d54710da0db9c5) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/dcopy-within` [(#17638)](https://github.com/stdlib-js/stdlib/pull/17638) _(by Gopal Raj Lohiya)_
+-   [`0929f1b`](https://github.com/stdlib-js/stdlib/commit/0929f1bac5dbd7f5b88b9102f6c4c8bec9030dd8) - **docs:** clean-up [(#17669)](https://github.com/stdlib-js/stdlib/pull/17669) _(by Philipp Burckhardt)_
+-   [`f9be1a7`](https://github.com/stdlib-js/stdlib/commit/f9be1a7bc4a115602e425dd7c79922bcdb5a902d) - **docs:** update Markdown equation elements [(#17653)](https://github.com/stdlib-js/stdlib/pull/17653) _(by stdlib-bot)_
+-   [`b52b516`](https://github.com/stdlib-js/stdlib/commit/b52b51673a9d7f096de368c5304a1360a94974cf) - **feat:** add `blas/ext/base/ndarray/dindex-of-less-than` [(#15884)](https://github.com/stdlib-js/stdlib/pull/15884) _(by Muhammad Haris)_
+-   [`66eb623`](https://github.com/stdlib-js/stdlib/commit/66eb623470b1bbeff0b67de64ac16142ca823e40) - **feat:** add `blas/ext/base/ndarray/sindex-of-less-than` [(#15885)](https://github.com/stdlib-js/stdlib/pull/15885) _(by Muhammad Haris)_
+-   [`c6c4f61`](https://github.com/stdlib-js/stdlib/commit/c6c4f6148d42d520ee377a504dfc38669a86ceba) - **docs:** update Markdown equation elements _(by stdlib-bot)_
+-   [`1e93479`](https://github.com/stdlib-js/stdlib/commit/1e9347953a0a5cd40ccc11505a0c31d9e87ddbff) - **docs:** update Markdown equation SVGs _(by stdlib-bot)_
 -   [`3d78524`](https://github.com/stdlib-js/stdlib/commit/3d785249e30d294e1423f71169ca4077056f349a) - **docs:** update example [(#17624)](https://github.com/stdlib-js/stdlib/pull/17624) _(by stdlib-bot)_
 -   [`4a2a95d`](https://github.com/stdlib-js/stdlib/commit/4a2a95db6c4b6280937a1207262ea9956cfc31e8) - **feat:** add `blas/ext/base/ndarray/dxpby` [(#17059)](https://github.com/stdlib-js/stdlib/pull/17059) _(by Sutar Siddhram Kashinath, Ujjwal Verma)_
 -   [`56f47ac`](https://github.com/stdlib-js/stdlib/commit/56f47ac6a10353f24b7c99ef6fa08e23c6d968a5) - **feat:** add `blas/ext/base/ndarray/gxpby` [(#17131)](https://github.com/stdlib-js/stdlib/pull/17131) _(by Sutar Siddhram Kashinath, Atharva Patange)_
