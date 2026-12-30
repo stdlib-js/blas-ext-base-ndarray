@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-20)
+## Unreleased (2026-12-30)
 
 <section class="features">
 
@@ -768,6 +768,14 @@
 
 <details>
 
+-   [`ae54634`](https://github.com/stdlib-js/stdlib/commit/ae546347184e5bfa47a6257276241dd00c902e21) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/dapxsumkbn` [(#17916)](https://github.com/stdlib-js/stdlib/pull/17916) _(by Deepanshu-Mehta)_
+-   [`dd4cba8`](https://github.com/stdlib-js/stdlib/commit/dd4cba82eb8d21e23d9665a3fe01e962b46bac76) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/clogspace` [(#17915)](https://github.com/stdlib-js/stdlib/pull/17915) _(by Deepanshu-Mehta)_
+-   [`5947229`](https://github.com/stdlib-js/stdlib/commit/5947229c4387ebcfa66c9ff5bc9f8890041221ab) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/gaxpb` [(#17914)](https://github.com/stdlib-js/stdlib/pull/17914) _(by Deepanshu-Mehta)_
+-   [`73e576a`](https://github.com/stdlib-js/stdlib/commit/73e576acf3d7e6c316f06980720e95a142103be2) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/gunitspace` [(#17902)](https://github.com/stdlib-js/stdlib/pull/17902) _(by Deepanshu-Mehta)_
+-   [`2e57f26`](https://github.com/stdlib-js/stdlib/commit/2e57f26da468c448a29f64aca9721b1369013bf7) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/zcopy-within` [(#17787)](https://github.com/stdlib-js/stdlib/pull/17787) _(by Gopal Raj Lohiya)_
+-   [`eb387d9`](https://github.com/stdlib-js/stdlib/commit/eb387d9bda3323b796e2365dfc9b925bb5291eb4) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/scopy-within` [(#17712)](https://github.com/stdlib-js/stdlib/pull/17712) _(by Gopal Raj Lohiya)_
+-   [`dc732b3`](https://github.com/stdlib-js/stdlib/commit/dc732b3521d102b4839d9fc92e0236c3cdd6f64f) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/swxsa` [(#17976)](https://github.com/stdlib-js/stdlib/pull/17976) _(by paradox8239-k2)_
+-   [`a04b290`](https://github.com/stdlib-js/stdlib/commit/a04b290e827ec36acba7573fa9c60f83fb7588db) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/cfill` [(#17928)](https://github.com/stdlib-js/stdlib/pull/17928) _(by Ayush Pathak)_
 -   [`e898097`](https://github.com/stdlib-js/stdlib/commit/e8980974b84c51bfc099a438a547f668b3c175c6) - **docs:** update example [(#17709)](https://github.com/stdlib-js/stdlib/pull/17709) _(by stdlib-bot)_
 -   [`af6692e`](https://github.com/stdlib-js/stdlib/commit/af6692e72bcde5a1dc50dd3f04d54710da0db9c5) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/dcopy-within` [(#17638)](https://github.com/stdlib-js/stdlib/pull/17638) _(by Gopal Raj Lohiya)_
 -   [`0929f1b`](https://github.com/stdlib-js/stdlib/commit/0929f1bac5dbd7f5b88b9102f6c4c8bec9030dd8) - **docs:** clean-up [(#17669)](https://github.com/stdlib-js/stdlib/pull/17669) _(by Philipp Burckhardt)_
@@ -1558,7 +1566,7 @@
 
 ### Contributors
 
-A total of 30 people contributed to this release. Thank you to the following contributors:
+A total of 32 people contributed to this release. Thank you to the following contributors:
 
 -   AP2203
 -   Aditya Kumar
@@ -1569,6 +1577,7 @@ A total of 30 people contributed to this release. Thank you to the following con
 -   Aryan Sharma
 -   Athan Reines
 -   Atharva Patange
+-   Ayush Pathak
 -   AyushiJain18270
 -   Chirag Anand
 -   Debojit Dey
@@ -1590,6 +1599,7 @@ A total of 30 people contributed to this release. Thank you to the following con
 -   UJJWAL RAJ
 -   Uday Kakade
 -   Ujjwal Verma
+-   paradox8239-k2
 
 </section>
 
