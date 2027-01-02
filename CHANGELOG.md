@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-30)
+## Unreleased (2027-01-02)
 
 <section class="features">
 
@@ -768,6 +768,9 @@
 
 <details>
 
+-   [`8c63578`](https://github.com/stdlib-js/stdlib/commit/8c63578de3f295cc707d4e7b3688b494c40e8977) - **docs:** update examples [(#18130)](https://github.com/stdlib-js/stdlib/pull/18130) _(by stdlib-bot)_
+-   [`888fff5`](https://github.com/stdlib-js/stdlib/commit/888fff505f349fb8e4e4834c46c8991df512408c) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/dfill` [(#18062)](https://github.com/stdlib-js/stdlib/pull/18062) _(by Anshika gupta)_
+-   [`f0e6088`](https://github.com/stdlib-js/stdlib/commit/f0e60886a5d0d64404c8b31418f580dfcb1af954) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/dapx` [(#18101)](https://github.com/stdlib-js/stdlib/pull/18101) _(by Mayankkumar208)_
 -   [`7fdb073`](https://github.com/stdlib-js/stdlib/commit/7fdb073a4a0e064b8426107b4db921ba18c5dd43) - **docs:** update examples [(#18042)](https://github.com/stdlib-js/stdlib/pull/18042) _(by stdlib-bot)_
 -   [`ae54634`](https://github.com/stdlib-js/stdlib/commit/ae546347184e5bfa47a6257276241dd00c902e21) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/dapxsumkbn` [(#17916)](https://github.com/stdlib-js/stdlib/pull/17916) _(by Deepanshu-Mehta)_
 -   [`dd4cba8`](https://github.com/stdlib-js/stdlib/commit/dd4cba82eb8d21e23d9665a3fe01e962b46bac76) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/clogspace` [(#17915)](https://github.com/stdlib-js/stdlib/pull/17915) _(by Deepanshu-Mehta)_
@@ -1567,13 +1570,14 @@
 
 ### Contributors
 
-A total of 32 people contributed to this release. Thank you to the following contributors:
+A total of 34 people contributed to this release. Thank you to the following contributors:
 
 -   AP2203
 -   Aditya Kumar
 -   Aman Singh
 -   Aniket Rana
 -   Aniket Sonawane
+-   Anshika gupta
 -   Arjan-P
 -   Aryan Sharma
 -   Athan Reines
@@ -1590,6 +1594,7 @@ A total of 32 people contributed to this release. Thank you to the following con
 -   Kaustubh Patange
 -   KevinF718
 -   MJ
+-   Mayankkumar208
 -   Muhammad Haris
 -   Philipp Burckhardt
 -   Prajjwal Bajpai
